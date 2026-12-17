@@ -1,7 +1,7 @@
 # PCG-Evaluation-SLR
 Extraction dataset, codebook, and statistical analysis scripts — Evaluation techniques for procedural puzzle generators: A systematic literature review
 
-This repository contains the anonymized supplementary material for a systematic literature review on evaluation techniques for puzzle level generators.
+This repository contains the anonymized supplementary material for a systematic literature review on evaluation techniques for puzzle level generators available at https://doi.org/10.1016/j.entcom.2026.101292.
 
 
 
